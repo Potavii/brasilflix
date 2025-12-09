@@ -1,0 +1,5 @@
+{
+  "name": "SenaiFlix",
+  "description": "A VOD platform inspired by Netflix with Admin Dashboard, Profile Management, and AI-powered features.",
+  "requestFramePermissions": []
+}
